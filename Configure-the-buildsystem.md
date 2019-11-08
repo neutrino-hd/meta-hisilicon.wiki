@@ -13,15 +13,15 @@ This shows how to setup the buildsystem for the "Mut@nt/Opticum AX HD60 4K UHD" 
 
 `cd ~/yocto`
 
-`git clone -b warrior git://git.yoctoproject.org/poky`
+`git clone -b zeus git://git.yoctoproject.org/poky`
 
 * Clone meta layers for neutrino and hd60 into the poky folder
 
 `cd poky`
 
-`git clone -b warrior https://github.com/neutrino-hd/meta-hd60.git`
+`git clone -b zeus https://github.com/neutrino-hd/meta-hd60.git`
 
-`git clone -b warrior https://github.com/neutrino-hd/meta-neutrino.git`
+`git clone -b zeus https://github.com/neutrino-hd/meta-neutrino.git`
 
 * Set the config example to an export variable
 
