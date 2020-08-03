@@ -3,7 +3,7 @@ This shows how to setup the buildsystem for the "Mut@nt/Opticum AX HD60 4K UHD" 
 
 * Install needed packages for Ubuntu
 
-`sudo apt-get install git make gcc gcc-10-multilib ++ diffstat texinfo chrpath libsdl2-dev gawk subversion libxml2-utils`
+`sudo apt-get install git make gcc gcc-9-multilib ++ diffstat texinfo chrpath libsdl2-dev gawk subversion libxml2-utils`
 
 * Create a folder for the buildsystem inside your home folder
 
