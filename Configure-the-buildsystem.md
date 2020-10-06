@@ -15,11 +15,11 @@ This shows how to setup the buildsystem for the "Mut@nt/Opticum AX HD60 4K UHD" 
 
 `git clone -b dunfell git://git.yoctoproject.org/poky`
 
-* Clone meta layers for neutrino and hd60 into the poky folder
+* Clone meta layers for neutrino and hisilicon into the poky folder
 
 `cd poky`
 
-`git clone -b dunfell https://github.com/neutrino-hd/meta-hd60.git`
+`git clone -b dunfell https://github.com/neutrino-hd/meta-hisilicon.git`
 
 `git clone -b dunfell https://github.com/neutrino-hd/meta-neutrino.git`
 
@@ -28,11 +28,11 @@ This shows how to setup the buildsystem for the "Mut@nt/Opticum AX HD60 4K UHD" 
 * Set the config example to an export variable
 
 to build a neutrino image:
-`export TEMPLATECONF=meta-hd60/example_neutrino`
+`export TEMPLATECONF=meta-hisilicon/example_neutrino`
 
-* Create the folder "build-hd60" using a shellscript (the script jumps automatically into the build folder)
+* Create the folder "build-hisilicon" using a shellscript (the script jumps automatically into the build folder)
 
-`. ./oe-init-build-env build-hd60`
+`. ./oe-init-build-env build-hisilicon`
 
 * Adjust the config to your needs 
 
@@ -42,5 +42,5 @@ to build a neutrino image:
 
 `bitbake neutrino-image`
 
-Finally the image can be found in tmp/deploy/images/hd60
+Finally the image can be found in tmp/deploy/images/${MACHINE}
 
