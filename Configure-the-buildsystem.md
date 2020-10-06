@@ -1,4 +1,4 @@
-This shows how to setup the buildsystem for the "Mut@nt/Opticum AX HD60 4K UHD" Settop Box  
+This shows how to setup the buildsystem for the "HiSilicon" Settop Box  
 
 
 * Install needed packages for Ubuntu
