@@ -13,17 +13,17 @@ This shows how to setup the buildsystem for the "HiSilicon" Settop Box
 
 `cd ~/yocto`
 
-`git clone -b dunfell git://git.yoctoproject.org/poky`
+`git clone -b gatesgarth git://git.yoctoproject.org/poky`
 
 * Clone meta layers for neutrino and hisilicon into the poky folder
 
 `cd poky`
 
-`git clone -b dunfell https://github.com/neutrino-hd/meta-hisilicon.git`
+`git clone -b gatesgarth https://github.com/neutrino-hd/meta-hisilicon.git`
 
-`git clone -b dunfell https://github.com/neutrino-hd/meta-neutrino.git`
+`git clone -b gatesgarth https://github.com/neutrino-hd/meta-neutrino.git`
 
-`git clone -b dunfell https://github.com/meta-qt5/meta-qt5.git`
+`git clone -b gatesgarth https://github.com/meta-qt5/meta-qt5.git`
 
 * Set the config example to an export variable
 
